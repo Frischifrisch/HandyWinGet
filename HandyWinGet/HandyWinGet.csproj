@@ -30,7 +30,7 @@
 		<PackageReference Include="Prism.DryIoc" Version="8.0.0.1909" />
 		<PackageReference Include="Microsoft.AppCenter.Analytics" Version="4.0.0" />
 		<PackageReference Include="Microsoft.AppCenter.Crashes" Version="4.0.0" />
-		<PackageReference Include="YamlDotNet" Version="9.1.0" />
+		<PackageReference Include="YamlDotNet" Version="18.1.2" />
 	</ItemGroup>
 	<ItemGroup>
 		<None Update="HandyUpdater.dll">
